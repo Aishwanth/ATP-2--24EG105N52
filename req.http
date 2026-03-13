@@ -1,0 +1,78 @@
+###user login
+
+
+
+GET http://localhost:3000/user-api/users
+Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InJhdmlAZ21haWwuY29tIiwiaWF0IjoxNzcyODc3OTAzLCJleHAiOjE3NzI4NzgzMDN9.dmceT_WgzFdSh4sqa5AOlqaOCneJVIJa6KeXfmhzueE; Path=/; HttpOnly; SameSite=Lax
+###read users by id
+###
+GET http://localhost:3000/user-api/users
+###
+POST http://localhost:3000/user-api/users
+Content-Type: application/json
+
+{
+    "username":"aishwanth",
+    "password":"aishu",
+    "email":"aishu@gmail.com",
+    "age":20
+}
+
+###
+PUT http://localhost:3000/user-api/users/69aa681073da6f4574b96870
+Content-Type: application/json
+
+{
+    "username":"aishu",
+    "password":"aishukumar",
+    "email":"aishu@gmail.com",
+    "age":20
+}
+###
+DELETE http://localhost:3000/user-api/users/69aa89d6fa6006a64e22de0a
+                           
+###user login
+POST http://localhost:3000/user-api/auth
+Content-Type: application/json
+
+{
+    "email":"aishu@gmail.com",
+    "password":"aishu"
+}
+
+//                             -------------PRODUCT-----------
+
+
+
+###
+POST http://localhost:3000/product-api/products
+Content-Type: application/json
+
+{
+    "productId":1,
+    "productName":"tv",
+    "productPrice":20000,
+    "productBrand":"LG"
+}
+###
+GET http://localhost:3000/product-api/products
+
+###
+GET http://localhost:3000/product-api/products/69aae43fcec51c8879641c38
+
+###
+PUT http://localhost:3000/product-api/products/69aae43fcec51c8879641c38
+Content-Type: application/json
+
+{
+    "productId":2,
+    "productName":"watch",
+    "productPrice":20000,
+    "productBrand":"XYZ"
+}
+
+###
+DELETE http://localhost:3000/product-api/products/69aae43fcec51c8879641c38
+
+###
+PUT http://localhost:3000/user-api/cart/product-id/69abf69257936497bd24a203
